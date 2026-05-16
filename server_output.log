@@ -1,0 +1,6 @@
+INFO:     Started server process [15924]
+INFO:     Waiting for application startup.
+{"event": "Startup seed skipped by configuration", "level": "warning", "logger": "app.main", "timestamp": "2026-05-08T18:49:33.491530Z"}
+{"app": "SFDA MDMA AI Dynamic Compliance Platform", "event": "Application startup completed", "level": "info", "logger": "app.main", "timestamp": "2026-05-08T18:49:33.493051Z"}
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8001 (Press CTRL+C to quit)

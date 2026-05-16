@@ -1,0 +1,63 @@
+{
+    "name": "sfda-mdma-ai",
+    "version": "1.0.0",
+    "description": "SFDA MDMA AI Dynamic Compliance Platform â€” Desktop Edition",
+    "main": "electron/main.js",
+    "private": true,
+    "scripts": {
+        "start": "electron .",
+        "dev": "electron .",
+        "build:backend": "build_backend.bat",
+        "build": "npm run build:backend && electron-builder",
+        "dist": "npm run build:backend && electron-builder --win",
+        "dist:nobuild": "electron-builder --win"
+    },
+    "build": {
+        "appId": "com.sfda.mdma-ai",
+        "productName": "SFDA MDMA AI",
+        "directories": {
+            "output": "release"
+        },
+        "files": [
+            "electron/**/*",
+            "package.json"
+        ],
+        "extraResources": [
+            {
+                "from": "dist/sfda-backend",
+                "to": "backend",
+                "filter": [
+                    "**/*"
+                ]
+            },
+            {
+                "from": "install_postgresql.ps1",
+                "to": "install_postgresql.ps1"
+            }
+        ],
+        "icon": "build/icon.png",
+        "win": {
+            "icon": "build/icon.png",
+            "target": [
+                "nsis"
+            ]
+        },
+        "nsis": {
+            "artifactName": "${productName}-Setup-${version}.exe",
+            "oneClick": false,
+            "perMachine": true,
+            "allowToChangeInstallationDirectory": true,
+            "createDesktopShortcut": true,
+            "createStartMenuShortcut": true,
+            "shortcutName": "SFDA MDMA AI",
+            "deleteAppDataOnUninstall": false
+        }
+    },
+    "devDependencies": {
+        "electron": "^35.0.0",
+        "electron-builder": "^25.0.0"
+    },
+    "dependencies": {
+        "extract-zip": "^2.0.1"
+    }
+}

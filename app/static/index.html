@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SFDA MDMA — Regulatory Dossier Workspace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            sfda: {
+              ink: "#0f172a",
+              muted: "#64748b",
+              line: "#e2e8f0",
+              primary: "#1e3a5f",
+              sky: "#4f6ef7"
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="/static/styles.css?v=20260509-enterprise-v26">
+</head>
+<body>
+  <section id="loginScreen" class="login-screen">
+    <div class="login-panel">
+      <div class="brand">
+        <div class="mark">SF</div>
+        <div>
+          <strong>SFDA MDMA Workspace</strong>
+          <span>Regulatory Compliance Platform</span>
+        </div>
+      </div>
+      <h1>Sign in to your workspace</h1>
+      <p class="muted">Access the MDMA dossier management system. Use your credentials or open the full local workspace.</p>
+      <div id="loginMessage" class="login-message hidden" aria-live="polite"></div>
+      <form id="loginForm" class="stacked-form">
+        <input name="username" type="text" autocomplete="username" required placeholder="Username">
+        <input name="password" type="password" autocomplete="current-password" required placeholder="Password">
+        <button class="primary" type="submit">Sign In</button>
+        <!-- Demo login removed per user request -->
+      </form>
+    </div>
+  </section>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="mainSidebar">
+      <div class="sidebar-header">
+        <div class="sidebar-logo">
+          <div class="mark">SF</div>
+          <div class="sidebar-logo-text">
+            <div class="sidebar-title">MDMA Drive</div>
+            <div class="sidebar-subtitle">SFDA Compliance</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sidebar-scroll">
+        <div id="sidebarProfile" class="sidebar-profile" tabindex="0" role="button" aria-label="User profile">
+          <div id="userAvatar" class="avatar">AD</div>
+          <strong id="userDisplayName">Administrator</strong>
+          <span id="userDisplayRole">admin</span>
+        </div>
+
+        <button id="newApplicationBtn" class="sidebar-new" type="button">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          <span class="sidebar-new-label">New Dossier</span>
+        </button>
+
+        <div class="sidebar-group">
+          <div class="sidebar-group-title">Workspace</div>
+          <div class="sidebar-nav">
+            <button class="sidebar-item active" data-view="dashboard">
+              <span class="sidebar-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg></span>
+              <span class="sidebar-label">My Drive</span>
+            </button>
+            <button class="sidebar-item" data-view="applications">
+              <span class="sidebar-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></span>
+              <span class="sidebar-label">Applications</span>
+            </button>
+            <button class="sidebar-item" data-view="technical-file">
+              <span class="sidebar-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><line x1="8" y1="7" x2="16" y2="7"/><line x1="8" y1="11" x2="14" y2="11"/></svg></span>
+              <span class="sidebar-label">Technical File</span>
+            </button>
+            <!-- Documents page removed per user request -->
+          </div>
+        </div>
+
+        <div class="sidebar-group">
+          <div class="sidebar-group-title">Analysis</div>
+          <div class="sidebar-nav">
+            <button class="sidebar-item" data-view="ai">
+              <span class="sidebar-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.376 3.622a1 1 0 0 1 3.002 3.002L7.368 18.635a2 2 0 0 1-.855.506l-2.872.838a.5.5 0 0 1-.62-.62l.838-2.872a2 2 0 0 1 .506-.854z"/></svg></span>
+              <span class="sidebar-label">AI Review Center</span>
+            </button>
+            <button class="sidebar-item" data-view="queries">
+              <span class="sidebar-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></span>
+              <span class="sidebar-label">SFDA Queries</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="sidebar-group">
+          <div class="sidebar-group-title">Resources</div>
+          <div class="sidebar-nav">
+            <button class="sidebar-item" data-view="master">
+              <span class="sidebar-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
+              <span class="sidebar-label">Knowledge Base</span>
+            </button>
+            <button class="sidebar-item" data-view="settings">
+              <span class="sidebar-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></span>
+              <span class="sidebar-label">Settings</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="connection-panel">
+          <div id="sidebarAppCard" class="sidebar-app-card"></div>
+          <span id="connectionBadge" class="badge live">Full workspace</span>
+          <button id="logoutBtn" class="secondary full" type="button">Sign out</button>
+        </div>
+      </div>
+    </aside>
+
+    <div class="main-layout" id="mainLayout">
+      <header class="top-header">
+        <button class="sidebar-toggle" id="sidebarToggle" type="button" aria-label="Toggle sidebar">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+        <div>
+          <p class="eyebrow">MDMA Regulatory Dossier Workspace</p>
+          <h1 id="pageTitle">Dashboard</h1>
+          <div class="application-context">
+            <label for="applicationSelector">Active dossier</label>
+            <select id="applicationSelector" class="form-select"></select>
+          </div>
+        </div>
+        <div class="actions">
+          <!-- Refresh button removed per user request -->
+        </div>
+      </header>
+
+      <div class="page-content">
+        <section id="alertHost" class="alert hidden" style="margin-bottom: 20px;"></section>
+        <div id="toastHost" class="toast-host" aria-live="polite" aria-atomic="true"></div>
+        <section id="dashboard" class="view active">
+          <div class="metric-grid">
+            <article class="metric">
+              <span>Submission Readiness</span>
+              <strong id="metricReadiness">0%</strong>
+            </article>
+            <article class="metric">
+              <span>Required Items</span>
+              <strong id="metricItems">0</strong>
+            </article>
+            <article class="metric">
+              <span>Open SFDA Queries</span>
+              <strong id="metricQueries">0</strong>
+            </article>
+            <article class="metric">
+              <span>AI Findings</span>
+              <strong id="metricFindings">0</strong>
+            </article>
+          </div>
+
+          <section class="panel">
+            <div class="panel-heading">
+              <h2>Application Profile</h2>
+              <span class="badge warn" id="profileModeBadge">Application specific</span>
+            </div>
+            <div id="applicationProfileSummary" class="profile-summary"></div>
+          </section>
+
+          <div class="content-grid">
+            <section class="panel wide">
+              <div class="panel-heading">
+                <h2>Section Readiness</h2>
+                <span id="activeApplicationLabel"></span>
+              </div>
+              <div id="sectionReadiness" class="section-list"></div>
+            </section>
+            <section class="panel">
+              <div class="panel-heading">
+                <h2>Critical Gaps</h2>
+              </div>
+              <div id="criticalGaps" class="gap-list"></div>
+            </section>
+          </div>
+        </section>
+
+        <section id="applications" class="view">
+          <div class="content-grid">
+            <section class="panel wide">
+              <div class="panel-heading">
+                <h2>Dossier Register</h2>
+                <input id="searchInput" class="search" placeholder="Search name, number, manufacturer...">
+              </div>
+              <div id="applicationList" class="application-list"></div>
+            </section>
+            <section class="panel">
+              <div class="panel-heading">
+                <h2>Create Dossier</h2>
+              </div>
+              <form id="applicationForm" class="stacked-form">
+                <input name="application_no" placeholder="Application number" required maxlength="20">
+                <input name="application_name" placeholder="Application name" required maxlength="20">
+                <input name="product_name" placeholder="Product / Device name" required>
+                <input name="manufacturer_name" placeholder="Manufacturer name" required>
+                <input name="sfda_class" placeholder="SFDA classification" required>
+                <textarea name="device_lists" placeholder="Device/accessory lists, one per line.&#10;Example: Iris scissors&#10;Bandage scissors&#10;Operating scissors"></textarea>
+                <select name="device_group_type" class="form-select">
+                  <option value="single_device">Single device</option>
+                  <option value="family">Family</option>
+                  <option value="system">System</option>
+                  <option value="procedure_pack">Procedure pack</option>
+                </select>
+                <select name="clinical_evidence_type" class="form-select">
+                  <option value="cer">Clinical evaluation report (CER)</option>
+                  <option value="equivalence">Equivalence</option>
+                  <option value="pmcf">PMCF</option>
+                  <option value="not_applicable">Not applicable</option>
+                </select>
+                <label><input type="checkbox" name="is_sterile"> Sterile device</label>
+                <label><input type="checkbox" name="has_software"> Contains software</label>
+                <label><input type="checkbox" name="is_electrical"> Electrical medical device</label>
+                <label><input type="checkbox" name="is_implantable"> Implantable device</label>
+                <label><input type="checkbox" name="has_accessories"> Includes accessories</label>
+                <!-- Base folder input removed per user request -->
+                <button class="primary" type="submit">Generate Technical File</button>
+              </form>
+            </section>
+          </div>
+        </section>
+
+        <section id="technical-file" class="view">
+          <section class="panel">
+            <div class="panel-heading">
+              <div>
+                <h2>Technical File Workspace</h2>
+                <p class="muted">Complete each MDMA subsection with evidence and field information.</p>
+              </div>
+              <div class="section-tools">
+                <button id="collapseSectionsBtn" class="secondary" type="button">Collapse All</button>
+                <button id="expandSectionsBtn" class="secondary" type="button">Expand All</button>
+                <button id="filterIncompleteBtn" class="secondary" type="button">Incomplete Only</button>
+              </div>
+            </div>
+            <div class="add-device-panel">
+              <div>
+                <strong>Add device / accessory list</strong>
+                <p class="muted">Adds device-specific Section 6 fields for each listed device.</p>
+              </div>
+              <input id="newDeviceListName" placeholder="e.g. Iris scissors, Bandage scissors">
+              <button id="addDeviceListBtn" class="primary" type="button">Add Device</button>
+            </div>
+            <div id="technicalFileWorkspace" class="section-workspace"></div>
+          </section>
+        </section>
+
+        <!-- Documents page removed per user request -->
+
+        <section id="ai" class="view">
+          <div class="content-grid">
+            <section class="panel wide">
+              <div class="panel-heading">
+                <h2>Regulatory Compliance Summary</h2>
+                <button id="generateSummaryBtn" class="primary">Generate Report</button>
+              </div>
+              <pre id="aiSummary" class="report-box"></pre>
+            </section>
+            <section class="panel">
+              <div class="panel-heading">
+                <h2>AI Regulatory Agent</h2>
+              </div>
+              <div id="chatLog" class="chat-log"></div>
+              <form id="chatForm" class="chat-form">
+                <input id="chatMessage" placeholder="Ask about SFDA MDMA evidence gaps...">
+                <button class="primary" type="submit">Send</button>
+              </form>
+            </section>
+          </div>
+        </section>
+
+        <section id="queries" class="view">
+          <div class="content-grid">
+            <section class="panel wide">
+              <div class="panel-heading">
+                <h2>SFDA Deficiency Queries</h2>
+              </div>
+              <div id="queryList" class="query-list"></div>
+            </section>
+            <section class="panel">
+              <div class="panel-heading">
+                <h2>New Query</h2>
+              </div>
+              <form id="queryForm" class="stacked-form">
+                <input name="query_no" placeholder="Query reference number" required>
+                <textarea name="query_text" placeholder="SFDA deficiency text" required></textarea>
+                <textarea name="response_text" placeholder="Draft response"></textarea>
+                <input name="due_date" type="date">
+                <button class="primary" type="submit">Create Query</button>
+              </form>
+            </section>
+          </div>
+        </section>
+
+        <section id="master" class="view">
+          <section class="panel">
+            <div class="panel-heading">
+              <h2>SFDA MDMA Knowledge Base</h2>
+            </div>
+            <div id="masterSections" class="master-grid"></div>
+          </section>
+          <section class="panel knowledge-source-panel">
+            <div class="panel-heading">
+              <h2>Specialized Dossier Knowledge</h2>
+              <span class="badge live">Procedure packs</span>
+            </div>
+            <div id="specializedKnowledge" class="knowledge-source-list"></div>
+          </section>
+        </section>
+
+        <section id="settings" class="view">
+          <section class="panel">
+            <div class="panel-heading">
+              <h2>Workspace Settings</h2>
+            </div>
+            <div class="settings-shell">
+              <div class="settings-nav" role="tablist" aria-label="Settings tabs">
+                <button type="button" class="settings-tab active" data-settings-tab="fields">Field Rules</button>
+                <button type="button" class="settings-tab" data-settings-tab="users">Users</button>
+                <button type="button" class="settings-tab" data-settings-tab="branding">Branding</button>
+                <button type="button" class="settings-tab" data-settings-tab="knowledge">Knowledge</button>
+              </div>
+              <div class="settings-content">
+                <div id="settingsFieldsTab" class="settings-view-tab">
+                  <div class="settings-section-header">
+                    <div>
+                      <h3>Field Configuration</h3>
+                      <p class="muted">Configure input types, labels, mandatory status, and attachment requirements.</p>
+                    </div>
+                  </div>
+                  <div id="settingsFieldsGrid" class="settings-field-grid"></div>
+                </div>
+                <div id="settingsUsersTab" class="settings-view-tab hidden">
+                  <div class="settings-section-header">
+                    <div>
+                      <h3>User Management</h3>
+                      <p class="muted">Manage local workspace users and roles.</p>
+                    </div>
+                    <button id="addUserBtn" class="primary" type="button">Add User</button>
+                  </div>
+                  <div id="settingsUsersList" class="settings-user-list"></div>
+                </div>
+                <div id="settingsBrandingTab" class="settings-view-tab hidden">
+                  <div class="settings-section-header">
+                    <div>
+                      <h3>Logo &amp; Favicon</h3>
+                      <p class="muted">Upload workspace branding assets.</p>
+                    </div>
+                  </div>
+                  <div class="settings-branding-grid">
+                    <label class="settings-upload-label">
+                      Workspace logo
+                      <input id="brandingLogo" type="file" accept="image/*">
+                    </label>
+                    <label class="settings-upload-label">
+                      Favicon
+                      <input id="brandingFavicon" type="file" accept="image/*">
+                    </label>
+                    <div class="settings-branding-preview">
+                      <div>
+                        <strong>Logo preview</strong>
+                        <div id="brandingLogoPreview" class="branding-preview-box"></div>
+                      </div>
+                      <div>
+                        <strong>Favicon preview</strong>
+                        <div id="brandingFaviconPreview" class="branding-preview-box small"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div id="settingsKnowledgeTab" class="settings-view-tab hidden">
+                  <div class="settings-section-header">
+                    <div>
+                      <h3>Knowledge Base Editor</h3>
+                      <p class="muted">Add or edit custom regulatory knowledge entries.</p>
+                    </div>
+                    <button id="addKnowledgeItemBtn" class="primary" type="button">Add Entry</button>
+                  </div>
+                  <div id="settingsKnowledgeList" class="settings-knowledge-list"></div>
+                </div>
+                <div class="settings-section-header" style="margin-top:24px;padding:16px 24px;border-top:1px solid var(--border)">
+                  <div>
+                    <h3>Import Existing Folders</h3>
+                    <p class="muted">Scan the storage folder for pre-existing application folders, or pick a folder from anywhere on disk to import as a dossier.</p>
+                  </div>
+                  <div style="display:flex;gap:8px">
+                    <button id="scanFoldersBtn" class="secondary" type="button">Scan for Folders</button>
+                    <button id="browseImportBtn" class="primary" type="button">Browse & Import</button>
+                  </div>
+                </div>
+                <div id="importScanResults" class="storage-scan-results" style="padding:0 24px 16px"></div>
+              </div>
+            </div>
+          </section>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <div id="confirmHost" class="confirm-host hidden" role="dialog" aria-modal="true" aria-labelledby="confirmTitle">
+    <div class="confirm-card">
+      <div class="confirm-icon">!</div>
+      <div class="confirm-copy">
+        <h2 id="confirmTitle">Confirm action</h2>
+        <p id="confirmMessage"></p>
+      </div>
+      <div class="confirm-actions">
+        <button id="confirmCancelBtn" class="secondary" type="button">Cancel</button>
+        <button id="confirmOkBtn" class="danger" type="button">Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="subcontractorModal" class="modal-host hidden" role="dialog" aria-modal="true" aria-labelledby="subcontractorModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="subcontractorModalTitle">Add Critical Subcontractor</h2>
+        <button id="subcontractorModalClose" class="modal-close" type="button" aria-label="Close modal">×</button>
+      </div>
+      <form id="subcontractorForm">
+        <input id="subcontractorName" name="name" placeholder="Subcontractor name" required>
+        <textarea id="subcontractorAddress" name="address" placeholder="Full address" required></textarea>
+        <input id="subcontractorContacts" name="contacts" placeholder="Contacts (email, phone)" required>
+        <label class="file-label">
+          Support documents (Quality agreement, certifications, etc.)
+          <input id="subcontractorFile" type="file" accept=".pdf,.docx,.xlsx,.jpg,.jpeg,.png" multiple>
+        </label>
+        <div class="modal-actions">
+          <button id="subcontractorCancelBtn" class="secondary" type="button">Cancel</button>
+          <button class="primary" type="submit">Add Subcontractor</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div id="newDossierModal" class="modal-host hidden" role="dialog" aria-modal="true" aria-labelledby="newDossierModalTitle">
+    <div class="modal-card wide">
+      <div class="modal-header">
+        <h2 id="newDossierModalTitle">New Dossier</h2>
+        <button id="newDossierModalClose" class="modal-close" type="button" aria-label="Close modal">×</button>
+      </div>
+      <form id="newDossierForm" class="stacked-form">
+        <div class="form-row">
+          <input name="application_no" placeholder="Application number" required maxlength="20">
+          <input name="application_name" placeholder="Application name" required maxlength="20">
+        </div>
+        <div class="form-row">
+          <input name="product_name" placeholder="Product / Device name" required>
+          <input name="manufacturer_name" placeholder="Manufacturer name" required>
+        </div>
+        <div class="form-row">
+          <input name="sfda_class" placeholder="SFDA classification" required>
+          <select name="device_group_type" class="form-select">
+            <option value="single_device">Single device</option>
+            <option value="family">Family</option>
+            <option value="system">System</option>
+            <option value="procedure_pack">Procedure pack</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <select name="clinical_evidence_type" class="form-select">
+            <option value="cer">Clinical evaluation report (CER)</option>
+            <option value="equivalence">Equivalence</option>
+            <option value="pmcf">PMCF</option>
+            <option value="not_applicable">Not applicable</option>
+          </select>
+        </div>
+        <textarea name="device_lists" placeholder="Device/accessory lists, one per line.&#10;Example: Iris scissors&#10;Bandage scissors&#10;Operating scissors"></textarea>
+        <div class="form-row checkboxes">
+          <label><input type="checkbox" name="is_sterile"> Sterile device</label>
+          <label><input type="checkbox" name="has_software"> Contains software</label>
+          <label><input type="checkbox" name="is_electrical"> Electrical medical device</label>
+          <label><input type="checkbox" name="is_implantable"> Implantable device</label>
+          <label><input type="checkbox" name="has_accessories"> Includes accessories</label>
+        </div>
+        <div style="border-top:1px solid var(--border);margin:8px 24px 0;padding-top:16px;text-align:center">
+          <p class="muted" style="margin-bottom:8px;font-size:0.8rem">… or import from an existing folder on disk</p>
+          <button id="newDossierImportBtn" class="secondary" type="button" style="width:100%">Browse &amp; Import Folder</button>
+        </div>
+        <div class="modal-actions">
+          <button id="newDossierCancelBtn" class="secondary" type="button">Cancel</button>
+          <button class="primary" type="submit">Generate Technical File</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="/static/app.js?v=20260508-enterprise-v8"></script>
+</body>
+</html>

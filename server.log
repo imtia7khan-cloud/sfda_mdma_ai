@@ -1,0 +1,2 @@
+{"event": "Startup seed skipped by configuration", "level": "warning", "logger": "app.main", "timestamp": "2026-05-08T18:45:56.358024Z"}
+{"app": "SFDA MDMA AI Dynamic Compliance Platform", "event": "Application startup completed", "level": "info", "logger": "app.main", "timestamp": "2026-05-08T18:45:56.359021Z"}

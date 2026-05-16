@@ -1,0 +1,1292 @@
+
+--- PAGE 1 ---
+Marketing Authorization Services
+MDMA-2
+1
+Introduction
+2
+Overview
+3
+Administrative Information
+4
+Design/Manufacturing Facilities
+and Critical Subcontractors
+Information
+5
+Device Type
+6
+Devices and Accessories
+Information
+7
+Design and Manufacturing
+Information
+8
+Quality Management System
+arrow_back
+Overview
+Does the applied device and their Accessories have valid approval from
+other Country or Jurisdiction?*
+Yes
+No
+2.1
+Country and Approval Evidence
+|
+add ADD NEW EVIDENCE
+2.1.1
+Please update your profile information (email, mobile number) as they will be used for sending login
+code
+UPDATE
+NOW
+close
+10:24 AM
+3-Oct-2025
+Saudi Arabia
+70
+عربي
+03/10/2025, 10:24
+SFDA
+https://ghad.sfda.gov.sa/en/dashboard/services/marketing-permissions/update/tfa/1607758
+1/2
+
+
+--- PAGE 2 ---
+9
+Essential Principles Checklist
+10
+Benefit-risk Analysis and Risk
+Management
+11
+Applicable Standards/National
+Regulations
+12
+Product Verification and
+Validation
+13
+Vigilance and Post Market
+Surveillance
+14
+Declarations of Conformity/
+Other Supporting Documents
+15
+Comments & Attachments
+16
+Submission and Fees
+Evidence
+Title:
+MHRA
+Country:
+United Kingdom
+Actions:
+Edit Details | Delete
+BACK
+CONTINUE
+SAVE AND CONTINUE LATER
+CANCEL
+10:24 AM
+3-Oct-2025
+Saudi Arabia
+70
+عربي
+03/10/2025, 10:24
+SFDA
+https://ghad.sfda.gov.sa/en/dashboard/services/marketing-permissions/update/tfa/1607758
+2/2
+
+
+--- PAGE 3 ---
+Marketing Authorization Services
+MDMA-2
+1
+Introduction
+2
+Overview
+3
+Administrative Information
+4
+Design/Manufacturing Facilities and
+Critical Subcontractors Information
+5
+Device Type
+6
+Devices and Accessories Information
+7
+Design and Manufacturing Information
+8
+Quality Management System
+9
+Essential Principles Checklist
+arrow_back
+Please update your profile information (email, mobile number) as they will be used for sending login code
+UPDATE NOW
+close
+10:27 AM
+3-Oct-2025
+Saudi Arabia
+70
+عربي
+Add New Device
+close
+Device Brand Name*
+.1.1
+Device Brief
+Description*
+.1.2
+Difference between variants* 
+Drag and drop files here to upload
+Maximum file size allowed is 25MB. Supported file formats include jpeg,
+jpg, pdf, png
+Browse Files
+.1.3
+ADD DEVICE
+CANCEL
+Update Now
+Browse Files
+Add Device
+Cancel
+
+
+--- PAGE 4 ---
+10
+Benefit-risk Analysis and Risk
+Management
+11
+Applicable Standards/National
+Regulations
+12
+Product Verification and Validation
+13
+Vigilance and Post Market Surveillance
+14
+Declarations of Conformity/ Other
+Supporting Documents
+15
+Comments & Attachments
+16
+Submission and Fees
+Devices and Accessories Information
+Search for Devices
+|
+ 
+addADD NEW DEVICE
+Product ID:
+ME0000000153SFDAA0
+0036
+Device Brand
+Name:
+Pack CABG
+
+
+--- PAGE 5 ---
+chevron_left
+navigate_next
+Device Brief
+Description:
+cardiothoracic produre 
+pack
+Classification
+of the Device:
+A
+Status:
+New
+Device
+Accessories:
+Manage Accessories 
+Device
+Variants:
+Manage Variants 
+Actions:
+View Details | Edit Details
+| Delete
+1
+BACK
+CONTINUE
+SAVE AND CONTINUE LATER
+CANCEL
+1
+Back
+Continue
+Save and continue later
+cancel
+
+
+--- PAGE 6 ---
+Marketing Authorization Services
+MDMA-2
+1
+Introduction
+2
+Overview
+3
+Administrative Information
+4
+Design/Manufacturing Facilities
+and Critical Subcontractors
+Information
+5
+Device Type
+6
+Devices and Accessories
+Information
+7
+Design and Manufacturing
+Information
+8
+Quality Management System
+9
+Essential Principles Checklist
+10
+Benefit-risk Analysis and Risk
+Management
+11
+Applicable Standards/National
+Regulations
+arrow_back
+Design and Manufacturing Information
+Full Design and Manufacturing Processes
+Maximum total size: 50MB. Supported file formats include jpeg, jpg, pdf, png
+insert_drive_file
+Attached File
+application/pdf - 06-01 Cleanroom - Product
+Assembly.pdf
+Process
+File Title
+file_upload Attach the supporting document
+search PREVIEW
+get_app DOWNLOAD
+add ADD ANOTHER
+7.1
+Applied Parts
+Maximum total size: 50MB. Supported file formats include jpeg, jpg, pdf, png
+7.2
+delete
+Please update your profile information (email, mobile number) as they will be used for sending login code
+UPDATE NOW
+close
+10:32 AM
+3-Oct-2025
+Saudi Arabia
+70
+عربي
+03/10/2025, 10:32
+SFDA
+https://ghad.sfda.gov.sa/en/dashboard/services/marketing-permissions/update/tfa/1607758
+1/6
+
+
+--- PAGE 7 ---
+12
+Product Verification and
+Validation
+13
+Vigilance and Post Market
+Surveillance
+14
+Declarations of Conformity/
+Other Supporting Documents
+15
+Comments & Attachments
+16
+Submission and Fees
+File Title
+file_upload Attach the supporting document
+add ADD ANOTHER
+Technical Specification
+Maximum total size: 50MB. Supported file formats include jpeg, jpg, pdf, png
+insert_drive_file
+Attached File
+application/pdf - F200058N.pdf
+File Title
+file_upload Attach the supporting document
+search PREVIEW
+get_app DOWNLOAD
+insert_drive_file
+Attached File
+application/pdf - F200151O.pdf
+File Title
+file_upload Attach the supporting document
+search PREVIEW
+get_app DOWNLOAD
+7.3
+delete
+delete
+10:32 AM
+3-Oct-2025
+Saudi Arabia
+70
+عربي
+03/10/2025, 10:32
+SFDA
+https://ghad.sfda.gov.sa/en/dashboard/services/marketing-permissions/update/tfa/1607758
+2/6
+
+
+--- PAGE 8 ---
+insert_drive_file
+Attached File
+application/pdf - F200584B.pdf
+PACK CARDIAC VALVE DETA
+File Title
+file_upload Attach the supporting document
+search PREVIEW
+get_app DOWNLOAD
+add ADD ANOTHER
+Full Device Description
+Maximum total size: 50MB. Supported file formats include jpeg, jpg, pdf, png
+insert_drive_file
+Attached File
+File Title 
+file_upload Attach the supporting documentsearchget_app
+add ADD ANOTHER
+7.4
+user, product, Software, Hardware, and other requirements
+7.5
+delete
+delete
+10:32 AM
+3-Oct-2025
+Saudi Arabia
+70
+عربي
+03/10/2025, 10:32
+SFDA
+https://ghad.sfda.gov.sa/en/dashboard/services/marketing-permissions/update/tfa/1607758
+3/6
+
+
+--- PAGE 9 ---
+Maximum total size: 50MB. Supported file formats include jpeg, jpg, pdf, png
+File Title
+file_upload Attach the supporting document
+add ADD ANOTHER
+Design Tracebility
+Maximum total size: 50MB. Supported file formats include jpeg, jpg, pdf, png
+File Title
+file_upload Attach the supporting document
+add ADD ANOTHER
+7.6
+Design Stages
+Maximum total size: 50MB. Supported file formats include jpeg, jpg, pdf, png
+Flow
+File Title
+7.7
+delete
+10:32 AM
+3-Oct-2025
+Saudi Arabia
+70
+عربي
+03/10/2025, 10:32
+SFDA
+https://ghad.sfda.gov.sa/en/dashboard/services/marketing-permissions/update/tfa/1607758
+4/6
+
+
+--- PAGE 10 ---
+insert_drive_file
+Attached File
+application/pdf - 06-03 Cleanroom - Multivac.pdf
+file_upload Attach the supporting document
+search PREVIEW
+get_app DOWNLOAD
+add ADD ANOTHER
+Manufacturing Processes
+Maximum total size: 50MB. Supported file formats include jpeg, jpg, pdf, png
+insert_drive_file
+Attached File
+application/pdf - 06-01 Cleanroom - Product
+Assembly.pdf
+MFg Process
+File Title
+file_upload Attach the supporting document
+search PREVIEW
+get_app DOWNLOAD
+add ADD ANOTHER
+7.8
+Manufacturing Structure
+Maximum total size: 50MB. Supported file formats include jpeg, jpg, pdf, png
+7.9
+delete
+10:32 AM
+3-Oct-2025
+Saudi Arabia
+70
+عربي
+03/10/2025, 10:32
+SFDA
+https://ghad.sfda.gov.sa/en/dashboard/services/marketing-permissions/update/tfa/1607758
+5/6
+
+
+--- PAGE 11 ---
+File Title
+file_upload Attach the supporting document
+add ADD ANOTHER
+BACK
+CONTINUE
+SAVE AND CONTINUE LATER
+CANCEL
+10:32 AM
+3-Oct-2025
+Saudi Arabia
+70
+عربي
+03/10/2025, 10:32
+SFDA
+https://ghad.sfda.gov.sa/en/dashboard/services/marketing-permissions/update/tfa/1607758
+6/6
+
+
+--- PAGE 12 ---
+Marketing Authorization Services
+MDMA-2
+1
+Introduction
+2
+Overview
+3
+Administrative Information
+4
+Design/Manufacturing Facilities
+and Critical Subcontractors
+Information
+5
+Device Type
+6
+Devices and Accessories
+Information
+7
+Design and Manufacturing
+Information
+8
+Quality Management System
+9
+Essential Principles Checklist
+10
+Benefit-risk Analysis and Risk
+Management
+11
+Applicable Standards/National
+Regulations
+arrow_back
+Quality Management System
+Manufacturer Quality Management System (QMS) Evidence *
+|
+add ADD NEW DEVICE
+8.1
+Title:
+iSO13485:2016
+Expiry Date:
+31/07/2028
+Actions:
+Edit Details | Delete
+Recent Audit Report *
+|
+add ADD NEW REPORT
+8.2
+Title:
+Audit Report
+Expiry Date:
+18/05/2026
+Actions:
+Edit Details | Delete
+Please update your profile information (email, mobile number) as they will be used for sending login code
+UPDATE NOW
+close
+10:33 AM
+3-Oct-2025
+Saudi Arabia
+70
+عربي
+03/10/2025, 10:33
+SFDA
+https://ghad.sfda.gov.sa/en/dashboard/services/marketing-permissions/update/tfa/1607758
+1/2
+
+
+--- PAGE 13 ---
+12
+Product Verification and
+Validation
+13
+Vigilance and Post Market
+Surveillance
+14
+Declarations of Conformity/
+Other Supporting Documents
+15
+Comments & Attachments
+16
+Submission and Fees
+Subcontractor Quality Management System (QMS) Evidence
+|
+add ADD NEW DEVICE
+8.3
+add
+Add at least one QMS for critical subcontractor
+BACK
+CONTINUE
+SAVE AND CONTINUE LATER
+CANCEL
+10:33 AM
+3-Oct-2025
+Saudi Arabia
+70
+عربي
+03/10/2025, 10:33
+SFDA
+https://ghad.sfda.gov.sa/en/dashboard/services/marketing-permissions/update/tfa/1607758
+2/2
+
+
+--- PAGE 14 ---
+Marketing Authorization Services
+MDMA-2
+1
+Introduction
+2
+Overview
+3
+Administrative Information
+4
+Design/Manufacturing Facilities
+and Critical Subcontractors
+Information
+5
+Device Type
+6
+Devices and Accessories
+Information
+7
+Design and Manufacturing
+Information
+8
+Quality Management System
+9
+Essential Principles Checklist
+10
+Benefit-risk Analysis and Risk
+Management
+11
+Applicable Standards/National
+Regulations
+arrow_back
+Essential Principles Checklist
+BACK
+CONTINUE
+SAVE AND CONTINUE LATER
+CANCEL
+Please update your profile information (email, mobile number) as they will be used for sending login code
+UPDATE NOW
+close
+Essential Principles (EPs)  Download the Template*
+Maximum total size: 50MB. Supported file formats include jpeg, jpg, pdf, png
+insert_drive_file
+Attached File
+application/pdf - EPC.pdf
+23/09/2025, 03:33 PM
+EPs
+File Title
+file_upload Attach the supporting document
+search PREVIEW
+get_app DOWNLOAD
+add ADD ANOTHER
+9.1
+delete
+10:33 AM
+3-Oct-2025
+Saudi Arabia
+70
+عربي
+03/10/2025, 10:33
+SFDA
+https://ghad.sfda.gov.sa/en/dashboard/services/marketing-permissions/update/tfa/1607758
+1/2
+
+
+--- PAGE 15 ---
+12
+Product Verification and
+Validation
+13
+Vigilance and Post Market
+Surveillance
+14
+Declarations of Conformity/
+Other Supporting Documents
+15
+Comments & Attachments
+16
+Submission and Fees
+10:33 AM
+3-Oct-2025
+Saudi Arabia
+70
+عربي
+03/10/2025, 10:33
+SFDA
+https://ghad.sfda.gov.sa/en/dashboard/services/marketing-permissions/update/tfa/1607758
+2/2
+
+
+--- PAGE 16 ---
+Marketing Authorization Services
+MDMA-2
+1
+Introduction
+2
+Overview
+3
+Administrative Information
+4
+Design/Manufacturing Facilities
+and Critical Subcontractors
+Information
+5
+Device Type
+6
+Devices and Accessories
+Information
+7
+Design and Manufacturing
+Information
+8
+Quality Management System
+9
+Essential Principles Checklist
+10
+Benefit-risk Analysis and Risk
+Management
+11
+Applicable Standards/National
+Regulations
+arrow_back
+Benefit-risk Analysis and Risk Management
+Benefit-risk Analysis, and Complete Risk Management File (RMF) provided according to a
+recognized standard*
+Maximum total size: 50MB. Supported file formats include jpeg, jpg, pdf, png
+insert_drive_file
+Attached File
+application/pdf - 12-09 Risk Management.pdf
+23/09/2025, 03:33 PM
+rmf
+File Title
+file_upload Attach the supporting document
+search PREVIEW
+get_app DOWNLOAD
+add ADD ANOTHER
+10.1
+usability validation
+Maximum total size: 50MB. Supported file formats include jpeg, jpg, pdf, png
+10.2
+delete
+Please update your profile information (email, mobile number) as they will be used for sending login code
+UPDATE NOW
+close
+10:34 AM
+3-Oct-2025
+Saudi Arabia
+70
+عربي
+03/10/2025, 10:34
+SFDA
+https://ghad.sfda.gov.sa/en/dashboard/services/marketing-permissions/update/tfa/1607758
+1/2
+
+
+--- PAGE 17 ---
+12
+Product Verification and
+Validation
+13
+Vigilance and Post Market
+Surveillance
+14
+Declarations of Conformity/
+Other Supporting Documents
+15
+Comments & Attachments
+16
+Submission and Fees
+File Title
+file_upload Attach the supporting document
+add ADD ANOTHER
+BACK
+CONTINUE
+SAVE AND CONTINUE LATER
+CANCEL
+10:34 AM
+3-Oct-2025
+Saudi Arabia
+70
+عربي
+03/10/2025, 10:34
+SFDA
+https://ghad.sfda.gov.sa/en/dashboard/services/marketing-permissions/update/tfa/1607758
+2/2
+
+
+--- PAGE 18 ---
+Marketing Authorization Services
+MDMA-2
+1
+Introduction
+2
+Overview
+3
+Administrative Information
+4
+Design/Manufacturing Facilities
+and Critical Subcontractors
+Information
+5
+Device Type
+6
+Devices and Accessories
+Information
+7
+Design and Manufacturing
+Information
+8
+Quality Management System
+9
+Essential Principles Checklist
+10
+Benefit-risk Analysis and Risk
+Management
+11
+Applicable Standards/National
+Regulations
+arrow_back
+Applicable Standards/National Regulations
+list applicable standards/ national regulations applicable to the devices and its
+accessories*
+Maximum total size: 50MB. Supported file formats include jpeg, jpg, pdf, png
+insert_drive_file
+Attached File
+File Title
+file_upload Attach the supporting document
+search PREVIEW
+get_app DOWNLOAD
+add ADD ANOTHER
+11.1
+Upload justification/evidence of equivalent demonstration of compliance*
+Maximum total size: 50MB. Supported file formats include jpeg, jpg, pdf, png
+11.2
+delete
+Please update your profile information (email, mobile number) as they will be used for sending login code
+UPDATE NOW
+close
+10:34 AM
+3-Oct-2025
+Saudi Arabia
+70
+عربي
+03/10/2025, 10:34
+SFDA
+https://ghad.sfda.gov.sa/en/dashboard/services/marketing-permissions/update/tfa/1607758
+1/2
+
+
+--- PAGE 19 ---
+12
+Product Verification and
+Validation
+13
+Vigilance and Post Market
+Surveillance
+14
+Declarations of Conformity/
+Other Supporting Documents
+15
+Comments & Attachments
+16
+Submission and Fees
+insert_drive_file
+Attached File
+mfg DECLARATION
+File Title
+file_upload Attach the supporting document
+search PREVIEW
+get_app DOWNLOAD
+add ADD ANOTHER
+BACK
+CONTINUE
+SAVE AND CONTINUE LATER
+CANCEL
+delete
+10:34 AM
+3-Oct-2025
+Saudi Arabia
+70
+عربي
+03/10/2025, 10:34
+SFDA
+https://ghad.sfda.gov.sa/en/dashboard/services/marketing-permissions/update/tfa/1607758
+2/2
+
+
+--- PAGE 20 ---
+Marketing Authorization Services
+MDMA-2
+1
+Introduction
+2
+Overview
+3
+Administrative Information
+4
+Design/Manufacturing Facilities
+and Critical Subcontractors
+Information
+5
+Device Type
+6
+Devices and Accessories
+Information
+7
+Design and Manufacturing
+Information
+8
+Quality Management System
+9
+Essential Principles Checklist
+10
+Benefit-risk Analysis and Risk
+Management
+11
+Applicable Standards/National
+Regulations
+arrow_back
+Product Verification and Validation
+Results of tests, such as engineering laboratory, Electrical safety and electromagnetic compatibility,
+simulated use and animal tests, regarding the pre-clinical safety of the device and its conformity with
+the specifications.
+Test Results*
+Maximum total size: 50MB. Supported file formats include jpeg, jpg, pdf, png
+insert_drive_file
+Attached File
+application/pdf - 12-09 Risk Management.pdf
+23/09/2025, 03:59 PM
+TEST
+File Title
+file_upload Attach the supporting document
+search PREVIEW
+get_app DOWNLOAD
+add ADD ANOTHER
+12.1
+delete
+Please update your profile information (email, mobile number) as they will be used for sending login code
+UPDATE NOW
+close
+10:34 AM
+3-Oct-2025
+Saudi Arabia
+70
+عربي
+03/10/2025, 10:35
+SFDA
+https://ghad.sfda.gov.sa/en/dashboard/services/marketing-permissions/update/tfa/1607758
+1/7
+
+
+--- PAGE 21 ---
+12
+Product Verification and
+Validation
+13
+Vigilance and Post Market
+Surveillance
+14
+Declarations of Conformity/
+Other Supporting Documents
+15
+Comments & Attachments
+16
+Submission and Fees
+in addition to data summaries and test conclusions for Biocompatibility of the device and its
+accessories including the identification of all materials in direct or indirect contact with the Patient or
+user and their Physical, chemical and microbiological characterization compatibility.
+Software verification and validation (describing the software design and development process and
+evidence of the validation of the software, as used in the finished device. This inforamtion shall typically
+include the summary results of all verification, validation and testing performed both in-house and in a
+simulated or actual user environment prior to final release. It shall also address all of the different
+hardware configurations and, where applicable, operating systems identified in the information supplied
+by the manufacturer).
+Add File*
+Maximum total size: 50MB. Supported file formats include jpeg, jpg, pdf, png
+insert_drive_file
+Attached File
+application/pdf - 12-09 Risk Management.pdf
+23/09/2025, 03:59 PM
+BIO
+File Title
+file_upload Attach the supporting document
+search PREVIEW
+get_app DOWNLOAD
+add ADD ANOTHER
+12.2
+Software Verification and Validation*
+Maximum total size: 50MB. Supported file formats include jpeg, jpg, pdf, png
+12.3
+delete
+10:34 AM
+3-Oct-2025
+70يبع
+03/10/2025, 10:35
+https://ghad.sfda.gov.sa/en/dashboard/services/marketing-permissions/update/tfa/1607758
+2/7
+
+
+--- PAGE 22 ---
+Evidence Supporting Life of product, Stability, Including Shelf Life
+insert_drive_file
+Attached File
+application/pdf - UN12-07 Declaration of conformity
+(F1-9).pdf
+23/09/2025, 03:59 PM
+NOT APPLICABLE
+File Title
+file_upload Attach the supporting document
+search PREVIEW
+get_app DOWNLOAD
+add ADD ANOTHER
+Evidence Supporting*
+Maximum total size: 50MB. Supported file formats include jpeg, jpg, pdf, png
+insert_drive_file
+Attached File
+application/pdf - 17-01 Post Market Surveillance.pdf
+23/09/2025, 03:59 PM
+SHELF LIFE
+File Title
+file_upload Attach the supporting document
+search PREVIEW
+get_app DOWNLOAD
+12.4
+delete
+delete
+10:34 AM
+3-Oct-2025
+Saudi Arabia
+70
+عربي
+03/10/2025, 10:35
+SFDA
+https://ghad.sfda.gov.sa/en/dashboard/services/marketing-permissions/update/tfa/1607758
+3/7
+
+
+--- PAGE 23 ---
+Device specific Performance and Safety characteristics as per intended use, such as specific standard
+and regulations to the technology
+Clinical evaluation report and its updates, including the clinical evaluation plan, evaluation of published
+literature applicable to the device, CV(s) for author(s) of clinical evaluation report, and referenced and
+cited literature.
+add ADD ANOTHER
+Performance and Safety*
+Maximum total size: 50MB. Supported file formats include jpeg, jpg, pdf, png
+insert_drive_file
+Attached File
+application/pdf - 17-03 Vigilance System.pdf
+23/09/2025, 03:59 PM
+VIGILANCE
+File Title
+file_upload Attach the supporting document
+search PREVIEW
+get_app DOWNLOAD
+add ADD ANOTHER
+12.5
+Clinical Evaluation*
+Maximum total size: 50MB. Supported file formats include jpeg, jpg, pdf, png
+12.6
+delete
+10:34 AM
+3-Oct-2025
+Saudi Arabia
+70
+عربي
+03/10/2025, 10:35
+SFDA
+https://ghad.sfda.gov.sa/en/dashboard/services/marketing-permissions/update/tfa/1607758
+4/7
+
+
+--- PAGE 24 ---
+Clinical investigation report(s), clinical investigation plan(s), and CV(s) for investigators
+insert_drive_file
+Attached File
+application/pdf - 17-03 Vigilance System.pdf
+23/09/2025, 04:00 PM
+VIGILANCE
+File Title
+file_upload Attach the supporting document
+search PREVIEW
+get_app DOWNLOAD
+add ADD ANOTHER
+Clinical Investigation
+Maximum total size: 50MB. Supported file formats include jpeg, jpg, pdf, png
+File Title
+file_upload Attach the supporting document
+add ADD ANOTHER
+12.7
+delete
+10:34 AM
+3-Oct-2025
+Saudi Arabia
+70
+عربي
+03/10/2025, 10:35
+SFDA
+https://ghad.sfda.gov.sa/en/dashboard/services/marketing-permissions/update/tfa/1607758
+5/7
+
+
+--- PAGE 25 ---
+The Post-Market Clinical Follow-up (PMCF) plan and PMCF evaluation report or a justification why a
+PMCF is not applicable.
+additional information required in specific cases, as per SFDA Requirements, such as devices
+(incorporates Medicinal Product, device utilizing human or animal tissues or cells, substances
+absorbed or locally dispersed in the human body)
+Post Market*
+Maximum total size: 50MB. Supported file formats include jpeg, jpg, pdf, png
+insert_drive_file
+Attached File
+application/pdf - 17-01 Post Market Surveillance.pdf
+23/09/2025, 04:00 PM
+PMS
+File Title
+file_upload Attach the supporting document
+search PREVIEW
+get_app DOWNLOAD
+add ADD ANOTHER
+12.8
+Additional Information
+Maximum total size: 50MB. Supported file formats include jpeg, jpg, pdf, png
+File Title
+12.9
+delete
+10:34 AM
+3-Oct-2025
+Saudi Arabia
+70
+عربي
+03/10/2025, 10:35
+SFDA
+https://ghad.sfda.gov.sa/en/dashboard/services/marketing-permissions/update/tfa/1607758
+6/7
+
+
+--- PAGE 26 ---
+file_upload Attach the supporting document
+add ADD ANOTHER
+BACK
+CONTINUE
+SAVE AND CONTINUE LATER
+CANCEL
+10:34 AM
+3-Oct-2025
+Saudi Arabia
+70
+عربي
+03/10/2025, 10:35
+SFDA
+https://ghad.sfda.gov.sa/en/dashboard/services/marketing-permissions/update/tfa/1607758
+7/7
+
+
+--- PAGE 27 ---
+Marketing Authorization Services
+MDMA-2
+1
+Introduction
+2
+Overview
+3
+Administrative Information
+4
+Design/Manufacturing Facilities
+and Critical Subcontractors
+Information
+5
+Device Type
+6
+Devices and Accessories
+Information
+7
+Design and Manufacturing
+Information
+8
+Quality Management System
+9
+Essential Principles Checklist
+10
+Benefit-risk Analysis and Risk
+Management
+11
+Applicable Standards/National
+Regulations
+arrow_back
+Vigilance and Post Market Surveillance
+Post-market surveillance plan
+Maximum total size: 50MB. Supported file formats include jpeg, jpg, pdf, png
+insert_drive_file
+Attached File
+application/pdf - 17-01 Post Market Surveillance.pdf
+23/09/2025, 04:02 PM
+PMS
+File Title
+file_upload Attach the supporting document
+search PREVIEW
+get_app DOWNLOAD
+add ADD ANOTHER
+13.1
+Periodic Safety Update Report (PSUR) and Post-Market surveillance Report
+Maximum total size: 50MB. Supported file formats include jpeg, jpg, pdf, png
+13.2
+delete
+Please update your profile information (email, mobile number) as they will be used for sending login code
+UPDATE NOW
+close
+10:35 AM
+3-Oct-2025
+Saudi Arabia
+70
+عربي
+03/10/2025, 10:35
+SFDA
+https://ghad.sfda.gov.sa/en/dashboard/services/marketing-permissions/update/tfa/1607758
+1/2
+
+
+--- PAGE 28 ---
+12
+Product Verification and
+Validation
+13
+Vigilance and Post Market
+Surveillance
+14
+Declarations of Conformity/
+Other Supporting Documents
+15
+Comments & Attachments
+16
+Submission and Fees
+insert_drive_file
+Attached File
+application/pdf - PSUR.pdf
+23/09/2025, 04:02 PM
+PSUR
+File Title
+file_upload Attach the supporting document
+search PREVIEW
+get_app DOWNLOAD
+add ADD ANOTHER
+BACK
+CONTINUE
+SAVE AND CONTINUE LATER
+CANCEL
+delete
+10:35 AM
+3-Oct-2025
+Saudi Arabia
+70
+عربي
+03/10/2025, 10:35
+SFDA
+https://ghad.sfda.gov.sa/en/dashboard/services/marketing-permissions/update/tfa/1607758
+2/2
+
+
+--- PAGE 29 ---
+Marketing Authorization Services
+MDMA-2
+1
+Introduction
+2
+Overview
+3
+Administrative Information
+4
+Design/Manufacturing Facilities
+and Critical Subcontractors
+Information
+5
+Device Type
+6
+Devices and Accessories
+Information
+7
+Design and Manufacturing
+Information
+8
+Quality Management System
+9
+Essential Principles Checklist
+10
+Benefit-risk Analysis and Risk
+Management
+11
+Applicable Standards/National
+Regulations
+arrow_back
+Declarations of Conformity/ Other Supporting Documents
+Draft DOC  Download the Template
+Maximum total size: 50MB. Supported file formats include jpeg, jpg, pdf, png
+insert_drive_file
+Attached File
+DOC Signed.pdf
+DOC
+File Title
+file_upload Attach the supporting document
+search PREVIEW
+get_app DOWNLOAD
+add ADD ANOTHER
+14.1
+Other Supporting Documents
+Maximum total size: 50MB. Supported file formats include jpeg, jpg, pdf, png
+14.2
+delete
+Please update your profile information (email, mobile number) as they will be used for sending login code
+UPDATE NOW
+close
+10:35 AM
+3-Oct-2025
+Saudi Arabia
+70
+عربي
+03/10/2025, 10:36
+SFDA
+https://ghad.sfda.gov.sa/en/dashboard/services/marketing-permissions/update/tfa/1607758
+1/2
+
+
+--- PAGE 30 ---
+12
+Product Verification and
+Validation
+13
+Vigilance and Post Market
+Surveillance
+14
+Declarations of Conformity/
+Other Supporting Documents
+15
+Comments & Attachments
+16
+Submission and Fees
+File Title
+file_upload Attach the supporting document
+add ADD ANOTHER
+BACK
+CONTINUE
+SAVE AND CONTINUE LATER
+CANCEL
+10:35 AM
+3-Oct-2025
+Saudi Arabia
+70
+عربي
+03/10/2025, 10:36
+SFDA
+https://ghad.sfda.gov.sa/en/dashboard/services/marketing-permissions/update/tfa/1607758
+2/2

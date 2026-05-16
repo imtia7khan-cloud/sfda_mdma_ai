@@ -1,0 +1,67 @@
+('C:\\Users\\dell\\Documents\\New '
+ 'project\\sfda_mdma_ai\\build\\pyinstaller\\sfda-backend\\sfda-backend.pkg',
+ {'BINARY': True,
+  'DATA': True,
+  'EXECUTABLE': True,
+  'EXTENSION': True,
+  'PYMODULE': True,
+  'PYSOURCE': True,
+  'PYZ': False,
+  'SPLASH': True,
+  'SYMLINK': False},
+ [('pyi-contents-directory _internal', '', 'OPTION'),
+  ('PYZ-00.pyz',
+   'C:\\Users\\dell\\Documents\\New '
+   'project\\sfda_mdma_ai\\build\\pyinstaller\\sfda-backend\\PYZ-00.pyz',
+   'PYZ'),
+  ('struct',
+   'C:\\Users\\dell\\Documents\\New '
+   'project\\sfda_mdma_ai\\build\\pyinstaller\\sfda-backend\\localpycs\\struct.pyc',
+   'PYMODULE'),
+  ('pyimod01_archive',
+   'C:\\Users\\dell\\Documents\\New '
+   'project\\sfda_mdma_ai\\build\\pyinstaller\\sfda-backend\\localpycs\\pyimod01_archive.pyc',
+   'PYMODULE'),
+  ('pyimod02_importers',
+   'C:\\Users\\dell\\Documents\\New '
+   'project\\sfda_mdma_ai\\build\\pyinstaller\\sfda-backend\\localpycs\\pyimod02_importers.pyc',
+   'PYMODULE'),
+  ('pyimod03_ctypes',
+   'C:\\Users\\dell\\Documents\\New '
+   'project\\sfda_mdma_ai\\build\\pyinstaller\\sfda-backend\\localpycs\\pyimod03_ctypes.pyc',
+   'PYMODULE'),
+  ('pyimod04_pywin32',
+   'C:\\Users\\dell\\Documents\\New '
+   'project\\sfda_mdma_ai\\build\\pyinstaller\\sfda-backend\\localpycs\\pyimod04_pywin32.pyc',
+   'PYMODULE'),
+  ('pyiboot01_bootstrap',
+   'C:\\Users\\dell\\Documents\\New '
+   'project\\sfda_mdma_ai\\.venv\\Lib\\site-packages\\PyInstaller\\loader\\pyiboot01_bootstrap.py',
+   'PYSOURCE'),
+  ('pyi_rth_inspect',
+   'C:\\Users\\dell\\Documents\\New '
+   'project\\sfda_mdma_ai\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_inspect.py',
+   'PYSOURCE'),
+  ('pyi_rth_pkgutil',
+   'C:\\Users\\dell\\Documents\\New '
+   'project\\sfda_mdma_ai\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_pkgutil.py',
+   'PYSOURCE'),
+  ('pyi_rth_multiprocessing',
+   'C:\\Users\\dell\\Documents\\New '
+   'project\\sfda_mdma_ai\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_multiprocessing.py',
+   'PYSOURCE'),
+  ('pyi_rth_cryptography_openssl',
+   'C:\\Users\\dell\\Documents\\New '
+   'project\\sfda_mdma_ai\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\rthooks\\pyi_rth_cryptography_openssl.py',
+   'PYSOURCE'),
+  ('run_server',
+   'C:\\Users\\dell\\Documents\\New project\\sfda_mdma_ai\\run_server.py',
+   'PYSOURCE')],
+ 'python312.dll',
+ True,
+ True,
+ False,
+ [],
+ None,
+ None,
+ None)

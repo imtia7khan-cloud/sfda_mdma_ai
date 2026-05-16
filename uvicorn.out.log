@@ -1,0 +1,284 @@
+{"event": "Startup seed skipped by configuration", "level": "warning", "logger": "app.main", "timestamp": "2026-05-03T03:55:40.023182Z"}
+{"app": "SFDA MDMA AI Dynamic Compliance Platform", "event": "Application startup completed", "level": "info", "logger": "app.main", "timestamp": "2026-05-03T03:55:40.024343Z"}
+INFO:     127.0.0.1:54834 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54834 - "POST /api/local-files/delete-section6-device-folder HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54834 - "POST /api/local-files/delete-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65404 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65407 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49678 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49699 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53092 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53092 - "GET /static/styles.css?v=20260503-section6-copy-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61019 - "GET /static/app.js?v=20260503-section6-copy-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61019 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55089 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55089 - "GET /static/styles.css?v=20260503-dribbble-dashboard-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61747 - "GET /static/app.js?v=20260503-dribbble-dashboard-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52032 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56316 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56316 - "GET /static/styles.css?v=20260503-dribbble-dashboard-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64268 - "GET /static/app.js?v=20260503-dribbble-dashboard-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64268 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62133 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49886 - "GET /static/styles.css?v=20260503-dribbble-dashboard-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49886 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55360 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55360 - "GET /static/styles.css?v=20260503-dribbble-dashboard-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59559 - "GET /static/app.js?v=20260503-dribbble-dashboard-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55294 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59219 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59219 - "GET /static/styles.css?v=20260503-dribbble-dashboard-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54994 - "GET /static/app.js?v=20260503-dribbble-dashboard-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64313 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64313 - "GET /static/styles.css?v=20260503-dribbble-dashboard-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65175 - "GET /static/app.js?v=20260503-dribbble-dashboard-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65175 - "GET /api/applications/list HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:65175 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51633 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51633 - "GET /static/styles.css?v=20260503-dribbble-dashboard-1 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59609 - "GET /static/app.js?v=20260503-dribbble-dashboard-1 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59609 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57696 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57696 - "GET /static/styles.css?v=20260503-dribbble-dashboard-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53039 - "GET /static/app.js?v=20260503-dribbble-dashboard-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61284 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64778 - "GET /static/app.js?v=20260503-dribbble-dashboard-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61284 - "GET /static/styles.css?v=20260503-dribbble-dashboard-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61284 - "GET /api/applications/list HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:61284 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55871 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55871 - "GET /static/styles.css?v=20260503-dribbble-dashboard-1 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55871 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55871 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55871 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57809 - "GET /static/styles.css?v=20260503-dribbble-dashboard-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52264 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52264 - "GET /static/styles.css?v=20260503-dribbble-dashboard-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52264 - "GET /static/app.js?v=20260503-dribbble-dashboard-1 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:52264 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51090 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55450 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55450 - "POST /api/local-files/write-device-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63706 - "POST /api/local-files/write-device-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63706 - "POST /api/local-files/write-device-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63706 - "POST /api/local-files/write-device-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63706 - "POST /api/local-files/write-device-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63706 - "POST /api/local-files/write-device-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63706 - "POST /api/local-files/write-device-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56709 - "POST /api/local-files/upload HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56709 - "POST /api/local-files/write-device-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49214 - "POST /api/local-files/write-device-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49214 - "POST /api/local-files/write-device-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54067 - "POST /api/local-files/write-device-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65204 - "POST /api/local-files/write-device-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51177 - "POST /api/local-files/upload HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51177 - "POST /api/local-files/write-device-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64309 - "POST /api/local-files/write-device-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64309 - "POST /api/local-files/write-device-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64309 - "POST /api/local-files/write-device-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61944 - "POST /api/local-files/write-device-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61944 - "POST /api/local-files/write-device-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61944 - "POST /api/local-files/write-device-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59805 - "POST /api/local-files/upload HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59805 - "POST /api/local-files/write-device-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51555 - "POST /api/local-files/write-device-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51555 - "POST /api/local-files/write-device-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51555 - "POST /api/local-files/write-device-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61876 - "POST /api/local-files/write-device-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59844 - "POST /api/local-files/write-device-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49832 - "POST /api/local-files/write-device-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49832 - "POST /api/local-files/write-device-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49832 - "POST /api/local-files/write-device-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50547 - "POST /api/local-files/write-device-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53452 - "POST /api/local-files/upload HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53452 - "POST /api/local-files/write-device-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54737 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55013 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54994 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54994 - "POST /api/local-files/write-device-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51041 - "POST /api/local-files/write-device-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57034 - "POST /api/local-files/write-device-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49468 - "POST /api/local-files/upload HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62866 - "POST /api/local-files/upload HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50374 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58537 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58537 - "GET /static/styles.css?v=20260503-modal-scroll-fix-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56213 - "GET /static/app.js?v=20260503-modal-scroll-fix-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64990 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64990 - "GET /static/styles.css?v=20260503-modal-scroll-fix-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55078 - "GET /static/app.js?v=20260503-modal-scroll-fix-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55078 - "GET /api/applications/list HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:55078 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55062 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55062 - "GET /static/styles.css?v=20260503-modal-scroll-fix-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52344 - "GET /static/app.js?v=20260503-modal-scroll-fix-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63358 - "GET /api/applications/list HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:63697 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52397 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63697 - "GET /static/styles.css?v=20260503-modal-scroll-fix-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52397 - "GET /static/app.js?v=20260503-modal-scroll-fix-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60870 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60870 - "GET /static/styles.css?v=20260503-modal-scroll-fix-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50263 - "GET /static/app.js?v=20260503-modal-scroll-fix-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50264 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61651 - "GET /static/app.js?v=20260503-modal-scroll-fix-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50264 - "GET /static/styles.css?v=20260503-modal-scroll-fix-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61651 - "GET /api/applications/list HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:61651 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62071 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62071 - "GET /static/styles.css?v=20260503-modal-scroll-fix-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53834 - "GET /static/app.js?v=20260503-modal-scroll-fix-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57275 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57275 - "GET /static/styles.css?v=20260503-modal-scroll-fix-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49308 - "GET /static/app.js?v=20260503-modal-scroll-fix-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49308 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57275 - "GET /api/applications/list HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:59342 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64993 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64993 - "GET /static/styles.css?v=20260503-modal-scroll-fix-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49952 - "GET /static/app.js?v=20260503-modal-scroll-fix-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56441 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56441 - "GET /static/styles.css?v=20260503-react-ui-components-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59320 - "GET /static/app.js?v=20260503-react-ui-components-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59320 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56441 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61420 - "GET /api/applications/list HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:61420 - "GET /api/applications/list HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:61420 - "GET /api/applications/list HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:62029 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64994 - "GET /api/applications/list HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:64990 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64990 - "GET /static/styles.css?v=20260503-react-ui-components-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55685 - "GET /static/app.js?v=20260503-react-ui-components-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58902 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59780 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58903 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58903 - "GET /static/app.js?v=20260503-react-ui-components-1 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58903 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59375 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59649 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51263 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51263 - "GET /static/styles.css?v=20260503-centered-messages-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53598 - "GET /static/app.js?v=20260503-centered-messages-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53598 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51263 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52351 - "GET /api/applications/list HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:58326 - "GET /api/applications/list HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:51071 - "POST /api/local-files/upload HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51071 - "POST /api/local-files/write-device-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55689 - "POST /api/local-files/delete-file HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55689 - "POST /api/local-files/write-device-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52305 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52305 - "GET /static/styles.css?v=20260503-centered-messages-1 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:52305 - "GET /static/app.js?v=20260503-centered-messages-1 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:52305 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51250 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56451 - "POST /api/local-files/delete-file HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63699 - "POST /api/local-files/delete-file HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54753 - "POST /api/local-files/delete-file HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53260 - "POST /api/local-files/delete-file HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53260 - "POST /api/local-files/delete-file HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53260 - "POST /api/local-files/delete-section6-device-folder HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53260 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51403 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51403 - "GET /static/styles.css?v=20260503-centered-messages-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51405 - "GET /static/app.js?v=20260503-centered-messages-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51532 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49408 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52660 - "GET /?v=dark-smoke HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52660 - "GET /static/styles.css?v=20260503-premium-dark-ui-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64544 - "GET /static/app.js?v=20260503-premium-dark-ui-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57808 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57038 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57038 - "GET /static/styles.css?v=20260503-premium-dark-ui-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62858 - "GET /static/app.js?v=20260503-premium-dark-ui-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62858 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57038 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53237 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53237 - "GET /static/styles.css?v=20260503-premium-dark-ui-1 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53237 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61651 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56647 - "GET /static/styles.css?v=20260503-premium-dark-ui-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64990 - "POST /api/auth/login HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:57660 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57660 - "GET /static/styles.css?v=20260503-premium-dark-ui-1 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57660 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60654 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50708 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51596 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62679 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62679 - "GET /static/styles.css?v=20260503-required-counts-2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62679 - "GET /static/app.js?v=20260503-required-counts-2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62679 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56198 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59426 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62585 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62585 - "GET /static/styles.css?v=20260503-technical-file-fixes-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60741 - "GET /static/app.js?v=20260503-technical-file-fixes-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60741 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62585 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54858 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54858 - "POST /api/local-files/write-device-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54755 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62265 - "POST /api/local-files/write-device-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57384 - "POST /api/local-files/delete-file HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57384 - "POST /api/local-files/delete-section6-device-folder HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57384 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49262 - "GET /api/applications/list HTTP/1.1" 403 Forbidden
+HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyBC2ACwF1r2qN5oe8UIUhtOfMgXm9XZYYY "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:58939 - "POST /api/ai/local-application-summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52500 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52641 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52641 - "GET /static/styles.css?v=20260503-content-scale-120-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52645 - "GET /static/app.js?v=20260503-content-scale-120-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52645 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63220 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53036 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53036 - "GET /static/styles.css?v=20260503-content-scale-115-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53037 - "GET /static/app.js?v=20260503-content-scale-115-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53037 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55803 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55803 - "GET /static/app.js?v=20260503-content-scale-115-1 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55810 - "GET /static/styles.css?v=20260503-content-scale-115-1 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55810 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60588 - "GET /api/applications/list HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:61034 - "POST /api/auth/login HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:61267 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65103 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65103 - "GET /static/styles.css?v=20260503-content-scale-115-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55557 - "GET /static/app.js?v=20260503-content-scale-115-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55557 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65103 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55072 - "GET /api/applications/list HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:52156 - "GET /api/applications/list HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:50606 - "GET /api/applications/list HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:53139 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54289 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59370 - "GET /storage/browser_uploads/KYmed-SCI-753MOD_demo-1777755715227/2_Overview/2_Overview/CertificationStatement HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59370 - "GET /storage/browser_uploads/KYmed-SCI-753MOD_demo-1777755715227/2_Overview/2_Overview/CertificationStatement HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59370 - "GET /storage/browser_uploads/KYmed-SCI-753MOD_demo-1777755715227/2_Overview/2_Overview/CertificationStatement HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59370 - "GET /storage/browser_uploads/KYmed-SCI-753MOD_demo-1777755715227/2_Overview/2_Overview/CertificationStatement HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59370 - "GET /storage/browser_uploads/KYmed-SCI-753MOD_demo-1777755715227/2_Overview/2_Overview/CertificationStatement HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59370 - "GET /storage/browser_uploads/KYmed-SCI-753MOD_demo-1777755715227/2_Overview/2_Overview/CertificationStatement HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:52793 - "GET /storage/browser_uploads/KYmed-SCI-753MOD_demo-1777755715227/2_Overview/2_Overview/20260502T210408Z_a782bccf-fad4-4d9d-b666-94546964b151_Certification_Statement.pdf HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52109 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52109 - "GET /static/styles.css?v=20260503-content-scale-115-1 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57555 - "GET /static/app.js?v=20260503-content-scale-115-1 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57555 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52109 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61710 - "POST /api/local-files/delete-file HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61978 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51501 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51501 - "GET /static/styles.css?v=20260503-webged-light-theme-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52154 - "GET /static/app.js?v=20260503-webged-light-theme-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52154 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51501 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56701 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61143 - "GET /static/styles.css?v=20260503-light-contrast-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61992 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50686 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50686 - "GET /static/styles.css?v=20260503-profile-contrast-hard-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63251 - "GET /static/app.js?v=20260503-profile-contrast-hard-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63251 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50686 - "POST /api/local-files/ensure-structure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51221 - "GET /storage/browser_uploads/KYmed-SCI-753MOD_demo-1777755715227/2_Overview/2_Overview/20260502T210408Z_a782bccf-fad4-4d9d-b666-94546964b151_Certification_Statement.pdf HTTP/1.1" 304 Not Modified
